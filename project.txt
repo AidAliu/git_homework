@@ -3,3 +3,5 @@ palidhje 1
 me shum lidhje 2
 
 commit -3
+
+gabim,gabim,mistake!!
